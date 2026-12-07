@@ -11,9 +11,9 @@
     "test": "faststore test"
   },
   "dependencies": {
-    "@faststore/cli": "4.7.0",
+    "@faststore/cli": "4.12.1",
+    "@vtex/faststore-plugin-buyer-portal": "2.0.61",
     "graphql": "^16.11.0",
-    "@vtex/faststore-plugin-buyer-portal": "2.0.57",
     "react": "^18.2.0",
     "react-dom": "^18.2.0"
   },
