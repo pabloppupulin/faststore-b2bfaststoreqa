@@ -4341,10 +4341,10 @@
   dependencies:
     axios "^1.7.7"
 
-"@vtex/faststore-plugin-buyer-portal@2.0.61":
-  version "2.0.61"
-  resolved "https://registry.yarnpkg.com/@vtex/faststore-plugin-buyer-portal/-/faststore-plugin-buyer-portal-2.0.61.tgz#acb0540a29393f71707d64bbb348a26b5b803888"
-  integrity sha512-/6mf/IPb6tZHT28Ewd3lKdWYerSSbfA4bkwwg47Jm7WrJRGFqVE91LOSkJMVxS4RdPOBvqSK6iOmQ4GHUjIIdw==
+"@vtex/faststore-plugin-buyer-portal@2.0.69":
+  version "2.0.69"
+  resolved "https://registry.yarnpkg.com/@vtex/faststore-plugin-buyer-portal/-/faststore-plugin-buyer-portal-2.0.69.tgz#8050cefd054fa7fc134411861f044f0554081e39"
+  integrity sha512-oEYq3D2HES5BlDnWklKswGGZwxmbSbPhypskfmn7wNPzrl0irNlpdt/BA2eq/9OsG9Xu+kKFHZkkwD5jedXWmg==
 
 "@vtex/faststore-sdk@0.1.1-canary.5":
   version "0.1.1-canary.5"
